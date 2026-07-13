@@ -1,0 +1,6 @@
+{
+  "name": "Invitación al Teatro",
+  "description": "Una invitación interactiva, mágica y romántica para ir al teatro, con un telón animado, botones juguetones y detalles encantadores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
